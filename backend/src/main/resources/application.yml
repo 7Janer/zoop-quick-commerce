@@ -1,0 +1,49 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: zoop-backend
+  datasource:
+    url: jdbc:postgresql://${DB_HOST:localhost}:${DB_PORT:5432}/${DB_NAME:zoop}
+    username: ${DB_USER:zoop}
+    password: ${DB_PASSWORD:zoop}
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: false
+    properties:
+      hibernate:
+        format_sql: true
+    open-in-view: false
+  mail:
+    host: ${SMTP_HOST:smtp.gmail.com}
+    port: ${SMTP_PORT:587}
+    username: ${SMTP_USERNAME:}
+    password: ${SMTP_PASSWORD:}
+    properties:
+      mail:
+        smtp:
+          auth: true
+          starttls:
+            enable: true
+
+app:
+  auth:
+    demo-otp-enabled: ${DEMO_OTP_ENABLED:true}
+    smtp-enabled: ${SMTP_ENABLED:false}
+  jwt:
+    secret: ${JWT_SECRET:change-this-super-secret-key-in-prod-please-32bytes+}
+    expiration-ms: ${JWT_EXPIRATION_MS:86400000}
+  cors:
+    allowed-origins: ${CORS_ORIGINS:http://localhost:5173}
+  delivery:
+    flat-fee: 19.00
+    free-above: 199.00
+    max-radius-km: 12
+    base-eta-minutes: 10
+    minutes-per-km: 2
+
+logging:
+  level:
+    com.zoop: INFO

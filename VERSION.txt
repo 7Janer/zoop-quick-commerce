@@ -1,0 +1,27 @@
+ZOOP UNIFIED SINGLE-UI EDITION — PLACEMENT DEMO PATCH 4
+Build date: 2026-08-20
+
+Expected Docker Compose services:
+- postgres
+- backend
+- frontend
+
+There is no standalone admin application or admin container.
+Admin functionality is included inside the frontend under /admin.
+Open only: http://localhost:5173
+
+Patch 1 fixes lazy-loading failures in product, cart and inventory responses,
+and makes demo-data initialization recover safely from a partial first boot.
+
+Patch 2 adds strict registration/address validation, checkout preview and
+confirmation, server-enforced 60-second cancellation, seeded rider assignment,
+rider details, and customer support/callback requests in the admin console.
+
+Patch 3 adds email-or-phone login, forgot/reset password with demo OTP,
+password visibility, admin support replies, clickable dashboard metrics,
+customer management, bill breakup, cleaner cancellation messaging, and
+cart-price change detection with final-total protection.
+
+Patch 4 adds OTP-gated account creation, optional real registration email via
+SMTP, a pinned checkout map, visible free-delivery progress, clearer customer
+messages in admin support, and a redesigned quick-commerce homepage.

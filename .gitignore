@@ -1,0 +1,14 @@
+# backend
+backend/target/
+backend/.mvn/
+*.class
+
+# frontend/admin
+frontend/node_modules/
+frontend/dist/
+admin/node_modules/
+admin/dist/
+.env
+
+# os
+.DS_Store
